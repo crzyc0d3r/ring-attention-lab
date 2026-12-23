@@ -30,15 +30,7 @@ The arrow points from the query to the key. In causal mode, “York” can see f
 
 ## Follow one packet
 
-```mermaid
-flowchart LR
-    A["Rank 1 · fixed Q1"] -->|"send KV"| B["Rank 2 · fixed Q2"]
-    B -->|"send KV"| C["Rank 3 · fixed Q3"]
-    C -->|"send KV"| D["Rank 4 · fixed Q4"]
-    D -->|"send KV"| A
-    A -.-> E["Update row maximum, mass and weighted sum"]
-    E --> F["Divide by mass after the last round"]
-```
+![Four workers keep queries fixed and pass key–value packets clockwise for three exchanges.](docs/architecture.svg)
 
 A rank is one worker. Each starts with its own paired keys and values. On each of the first three rounds, the worker queues the current pair for its successor, scores the pair against its fixed queries, then receives its predecessor's pair. The fourth round needs no further transfer. Even a rank that skips a future block must still forward it when another rank needs it.
 
