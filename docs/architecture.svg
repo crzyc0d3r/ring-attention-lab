@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 751" width="960" height="751" role="img" aria-labelledby="title desc" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Four workers keep queries fixed and pass key–value packets clockwise for three exchanges.</title>
+  <desc id="desc">Rank 1 scores KV1, KV4, KV3 and KV2. Each rank rescales its running maximum, mass and weighted sum as packets arrive. After the last round it divides the weighted sum by the mass.</desc>
+  <rect x="1" y="1" width="958" height="749" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+  <rect x="218" y="25" width="524" height="58" rx="29" fill="#dae8fa" stroke="none" stroke-width="1.6"/>
+  <text x="503" y="62" font-size="23" font-weight="700" text-anchor="middle" fill="#10213a">Fixed queries, moving keys and values</text>
+  <path d="M257.0 68v-9q0 -7 -10 -7v-7" stroke="#227b80" stroke-width="3" fill="none"/>
+  <circle cx="247" cy="43" r="4" fill="#227b80" stroke="none" stroke-width="2.5"/>
+  <path d="M257.0 68v-9q0 -7 10 -7v-7" stroke="#227b80" stroke-width="3" fill="none"/>
+  <circle cx="267" cy="43" r="4" fill="#227b80" stroke="none" stroke-width="2.5"/>
+  <circle cx="257" cy="65" r="4" fill="#10213a" stroke="none" stroke-width="2.5"/>
+  <text x="257" y="141" font-size="29" font-weight="700" text-anchor="middle" fill="#57e0cb">Four workers</text>
+  <text x="710" y="141" font-size="29" font-weight="700" text-anchor="middle" fill="#8eb5ff">Packets at rank 1</text>
+  <text x="257" y="175" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Each worker keeps its own queries.</text>
+  <text x="710" y="175" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Four keys per block in this run.</text>
+  <rect x="66" y="216" width="156" height="92" rx="16" fill="#103633" stroke="#317e75" stroke-width="1.6"/>
+  <text x="144" y="254" font-size="24" font-weight="700" text-anchor="middle" fill="#57e0cb">Rank 1</text>
+  <text x="144" y="285" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Fixed Q1</text>
+  <rect x="292" y="216" width="156" height="92" rx="16" fill="#192e4e" stroke="#456ca6" stroke-width="1.6"/>
+  <text x="370" y="254" font-size="24" font-weight="700" text-anchor="middle" fill="#8eb5ff">Rank 2</text>
+  <text x="370" y="285" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Fixed Q2</text>
+  <rect x="292" y="412" width="156" height="92" rx="16" fill="#192e4e" stroke="#456ca6" stroke-width="1.6"/>
+  <text x="370" y="450" font-size="24" font-weight="700" text-anchor="middle" fill="#8eb5ff">Rank 3</text>
+  <text x="370" y="481" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Fixed Q3</text>
+  <rect x="66" y="412" width="156" height="92" rx="16" fill="#192e4e" stroke="#456ca6" stroke-width="1.6"/>
+  <text x="144" y="450" font-size="24" font-weight="700" text-anchor="middle" fill="#8eb5ff">Rank 4</text>
+  <text x="144" y="481" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Fixed Q4</text>
+  <path d="M226 262H278" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -12,-7 -12,7" fill="#57e0cb" transform="translate(288 262)"/>
+  <path d="M370 312V398" stroke="#8eb5ff" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#8eb5ff" transform="translate(370 408)"/>
+  <path d="M288 458H236" stroke="#8eb5ff" stroke-width="3" fill="none"/>
+  <polygon points="0,0 12,-7 12,7" fill="#8eb5ff" transform="translate(226 458)"/>
+  <path d="M144 408V322" stroke="#8eb5ff" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,12 7,12" fill="#8eb5ff" transform="translate(144 312)"/>
+  <text x="257" y="346" font-size="22" font-weight="600" text-anchor="middle" fill="#f1f5fc">Pass KV</text>
+  <text x="257" y="376" font-size="19" font-weight="400" text-anchor="middle" fill="#c0cfe2">3 transfers</text>
+  <circle cx="558" cy="238" r="19" fill="#103633" stroke="#57e0cb" stroke-width="2"/>
+  <text x="558" y="245" font-size="20" font-weight="700" text-anchor="middle" fill="#57e0cb">1</text>
+  <rect x="605" y="214" width="112" height="48" rx="12" fill="#103633" stroke="#317e75" stroke-width="1.6"/>
+  <text x="661" y="245" font-size="21" font-weight="700" text-anchor="middle" fill="#57e0cb">KV1</text>
+  <path d="M558 260V280" stroke="#c0cfe2" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#c0cfe2" transform="translate(558 290)"/>
+  <text x="824" y="245" font-size="19" font-weight="600" text-anchor="middle" fill="#c0cfe2">4 keys seen</text>
+  <circle cx="558" cy="312" r="19" fill="#192e4e" stroke="#8eb5ff" stroke-width="2"/>
+  <text x="558" y="319" font-size="20" font-weight="700" text-anchor="middle" fill="#8eb5ff">2</text>
+  <rect x="605" y="288" width="112" height="48" rx="12" fill="#192e4e" stroke="#456ca6" stroke-width="1.6"/>
+  <text x="661" y="319" font-size="21" font-weight="700" text-anchor="middle" fill="#8eb5ff">KV4</text>
+  <path d="M558 334V354" stroke="#c0cfe2" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#c0cfe2" transform="translate(558 364)"/>
+  <text x="824" y="319" font-size="19" font-weight="600" text-anchor="middle" fill="#c0cfe2">8 keys seen</text>
+  <circle cx="558" cy="386" r="19" fill="#192e4e" stroke="#8eb5ff" stroke-width="2"/>
+  <text x="558" y="393" font-size="20" font-weight="700" text-anchor="middle" fill="#8eb5ff">3</text>
+  <rect x="605" y="362" width="112" height="48" rx="12" fill="#192e4e" stroke="#456ca6" stroke-width="1.6"/>
+  <text x="661" y="393" font-size="21" font-weight="700" text-anchor="middle" fill="#8eb5ff">KV3</text>
+  <path d="M558 408V428" stroke="#c0cfe2" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#c0cfe2" transform="translate(558 438)"/>
+  <text x="824" y="393" font-size="19" font-weight="600" text-anchor="middle" fill="#c0cfe2">12 keys seen</text>
+  <circle cx="558" cy="460" r="19" fill="#192e4e" stroke="#8eb5ff" stroke-width="2"/>
+  <text x="558" y="467" font-size="20" font-weight="700" text-anchor="middle" fill="#8eb5ff">4</text>
+  <rect x="605" y="436" width="112" height="48" rx="12" fill="#192e4e" stroke="#456ca6" stroke-width="1.6"/>
+  <text x="661" y="467" font-size="21" font-weight="700" text-anchor="middle" fill="#8eb5ff">KV2</text>
+  <text x="824" y="467" font-size="19" font-weight="600" text-anchor="middle" fill="#c0cfe2">16 keys seen</text>
+  <path d="M64 537H896" stroke="#304157" stroke-width="2" fill="none"/>
+  <text x="480" y="582" font-size="27" font-weight="700" text-anchor="middle" fill="#f1f5fc">Update each query as packets arrive</text>
+  <text x="480" y="617" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Keep the running maximum, rescale earlier contributions and add the new values.</text>
+  <text x="480" y="649" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">After round four, normalize once.</text>
+  <rect x="213" y="669" width="534" height="58" rx="29" fill="#dae8fa" stroke="none" stroke-width="1.6"/>
+  <text x="503" y="706" font-size="25" font-weight="700" text-anchor="middle" fill="#10213a">Output  =  weighted sum ÷ mass</text>
+  <circle cx="252" cy="698" r="15" fill="#247e76" stroke="none" stroke-width="2.5"/>
+  <path d="M245.0 698l5 5 10 -11" stroke="#f1f5fc" stroke-width="3" fill="none"/>
+</svg>
